@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stampt Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Public+Sans:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root {
+    --paper:      #f7f1e4;
+    --surface:    #fffaf0;
+    --ink:        #101a2e;
+    --ink-soft:   #46506b;
+    --ink-faint:  #7b8298;
+    --rule:       #ddd3bf;
+    --amber:      #d98c0b;
+    --amber-soft: #f5a623;
+
+    --display: "Newsreader", Georgia, "Times New Roman", serif;
+    --body:    "Public Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --mono:    "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper:      #12151c;
+      --surface:    #191d26;
+      --ink:        #eee7d9;
+      --ink-soft:   #b3b8c6;
+      --ink-faint:  #7f8698;
+      --rule:       #2e3440;
+      --amber:      #f5a623;
+      --amber-soft: #c9861a;
+    }
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--body);
+    font-size: 16px;
+    line-height: 1.65;
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap { max-width: 47rem; margin: 0 auto; padding: 4rem 1.5rem 6rem; }
+
+  .masthead { display: flex; flex-direction: column; gap: 1.25rem; }
+
+  .stamp { width: 58px; height: 58px; flex: none; }
+
+  .eyebrow {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--amber);
+  }
+
+  h1 {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: clamp(2.1rem, 5.5vw, 3rem);
+    line-height: 1.12;
+    letter-spacing: -0.015em;
+    margin: 0;
+    text-wrap: balance;
+  }
+
+  .standfirst {
+    font-family: var(--display);
+    font-size: 1.16rem;
+    line-height: 1.55;
+    color: var(--ink-soft);
+    margin: 0;
+    max-width: 38rem;
+  }
+
+  .meta {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    color: var(--ink-faint);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.4rem;
+  }
+
+  .postrule {
+    height: 3px;
+    background-image: linear-gradient(90deg, var(--amber-soft) 0 12px, transparent 12px 22px);
+    background-repeat: repeat-x;
+    background-size: 22px 3px;
+    margin: 3rem 0;
+    opacity: 0.85;
+  }
+
+  .glance {
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: 1.5rem 1.6rem;
+  }
+
+  .glance h2 {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin: 0 0 1.1rem;
+    font-weight: 500;
+  }
+
+  .glance dl {
+    margin: 0;
+    display: grid;
+    grid-template-columns: minmax(8.5rem, auto) 1fr;
+    gap: 0.85rem 1.5rem;
+  }
+
+  .glance dt { font-weight: 700; font-size: 0.87rem; color: var(--ink); }
+  .glance dd { margin: 0; font-size: 0.92rem; color: var(--ink-soft); }
+
+  section { margin-top: 2.9rem; }
+
+  .head {
+    display: flex;
+    align-items: baseline;
+    gap: 0.85rem;
+    margin-bottom: 0.7rem;
+  }
+
+  .num {
+    font-family: var(--mono);
+    font-size: 0.78rem;
+    color: var(--amber);
+    flex: none;
+    padding-top: 0.15rem;
+  }
+
+  h2.title {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 1.42rem;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+    margin: 0;
+  }
+
+  section p { margin: 0 0 0.9rem; max-width: 40rem; }
+  section p:last-child { margin-bottom: 0; }
+
+  ul { margin: 0 0 0.9rem; padding-left: 1.15rem; max-width: 40rem; }
+  li { margin-bottom: 0.5rem; }
+  li::marker { color: var(--amber); }
+
+  strong { font-weight: 700; }
+
+  a { color: var(--ink); text-decoration-color: var(--amber); text-underline-offset: 3px; }
+  a:focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; border-radius: 2px; }
+
+  .scroller { overflow-x: auto; margin-bottom: 0.9rem; }
+
+  table { border-collapse: collapse; width: 100%; min-width: 30rem; font-size: 0.9rem; }
+
+  th {
+    text-align: left;
+    font-family: var(--mono);
+    font-weight: 500;
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    padding: 0 1rem 0.6rem 0;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  td {
+    padding: 0.8rem 1rem 0.8rem 0;
+    border-bottom: 1px solid var(--rule);
+    color: var(--ink-soft);
+    vertical-align: top;
+  }
+
+  td:first-child { color: var(--ink); font-weight: 500; }
+
+  footer {
+    margin-top: 3.5rem;
+    padding-top: 1.4rem;
+    border-top: 1px solid var(--rule);
+    font-family: var(--mono);
+    font-size: 0.74rem;
+    color: var(--ink-faint);
+  }
+
+  @media (max-width: 34rem) {
+    .glance dl { grid-template-columns: 1fr; gap: 0.3rem; }
+    .glance dd { margin-bottom: 0.7rem; }
+    .head { gap: 0.6rem; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <header class="masthead">
+    <svg class="stamp" viewBox="0 0 100 100" role="img" aria-label="Stampt postmark">
+      <g fill="none" stroke="var(--amber-soft)" stroke-width="7" stroke-linecap="butt"
+         stroke-dasharray="6 7">
+        <circle cx="50" cy="50" r="42"/>
+      </g>
+      <g fill="none" stroke="var(--ink)" stroke-width="5">
+        <circle cx="50" cy="50" r="33"/>
+        <circle cx="50" cy="50" r="22"/>
+        <line x1="28" y1="50" x2="72" y2="50"/>
+        <ellipse cx="50" cy="50" rx="9.5" ry="22"/>
+      </g>
+    </svg>
+
+    <div class="eyebrow">Stampt &middot; Privacy Policy</div>
+    <h1>What Stampt knows about you</h1>
+    <p class="standfirst">
+      Stampt is a travel journal. It holds the trips, photos and notes you put
+      into it &mdash; and this page sets out exactly what that means, in the order
+      that matters most.
+    </p>
+    <div class="meta">
+      <span>Effective 13 December 2026</span>
+      <span>Last updated 22 December 2026</span>
+      <span>Applies to Stampt for iOS and Android</span>
+    </div>
+  </header>
+
+  <div class="postrule" role="separator"></div>
+
+  <div class="glance">
+    <h2>At a glance</h2>
+    <dl>
+      <dt>Your photos</dt>
+      <dd>Stored in Google Firebase, visible to people you share a trip with.</dd>
+
+      <dt>Your location</dt>
+      <dd>Read only from the photos you choose. Stampt never tracks your device.</dd>
+
+      <dt>Advertising</dt>
+      <dd>None. Stampt does not sell your data or share it with advertisers.</dd>
+
+      <dt>Deleting it</dt>
+      <dd>Delete your account inside the app. It takes your photos and trips with it.</dd>
+    </dl>
+  </div>
+
+  <section>
+    <div class="head"><span class="num">01</span><h2 class="title">Who we are</h2></div>
+    <p>
+      Stampt (&ldquo;Stampt&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) is a mobile
+      travel-journal application operated jointly by <strong>Anish Raj Garg</strong> and
+      <strong>Sifti Kaur</strong>, who are the joint data controllers for the information
+      described here. Stampt is not an incorporated company.
+    </p>
+    <p>
+      For any question about this policy or your data &mdash; including a request to
+      access, correct, export or erase it &mdash; write to
+      <a href="mailto:stampt.2026@gmail.com">stampt.2026@gmail.com</a>. This is the
+      fastest way to reach us and we read it. If you need a postal address for a
+      formal legal notice, ask at that address and we will provide one.
+    </p>
+  </section>
+
+  <section>
+    <div class="head"><span class="num">02</span><h2 class="title">What we collect</h2></div>
+    <p><strong>Account information.</strong> Your name, email address, and a password
+      you set. If you add a profile picture or a short bio, we store those too.</p>
+    <p><strong>What you put in the app.</strong> Trips and passports you create, place
+      names, visit dates, notes, wishlist countries and cities, and the photos you
+      attach. This is the content Stampt exists to hold.</p>
+    <p><strong>Information inside your photos.</strong> When you attach a photo, Stampt
+      reads the metadata your camera wrote into the file &mdash; the date it was taken and,
+      where present, the GPS coordinates. This is how places are detected and grouped
+      automatically. See section 4.</p>
+    <p><strong>Place searches.</strong> When you type a place name, the text you type is
+      sent to our mapping provider to return matching suggestions.</p>
+    <p><strong>Social connections.</strong> Your friend code, who you are connected to,
+      and who shares each trip with you.</p>
+    <p>Stampt has no analytics or advertising SDKs. We do not build advertising profiles,
+      and we do not track you across other apps or websites.</p>
+  </section>
+
+  <section>
+    <div class="head"><span class="num">03</span><h2 class="title">Why we use it</h2></div>
+    <ul>
+      <li><strong>To run the app</strong> &mdash; signing you in, storing your trips, syncing them to your devices.</li>
+      <li><strong>To group photos into places</strong> &mdash; using the date and coordinates in the photo file.</li>
+      <li><strong>To turn place names into map points</strong> &mdash; so your trips can show a location.</li>
+      <li><strong>To let people share trips</strong> &mdash; showing your name and picture to people you are connected with.</li>
+      <li><strong>To keep accounts secure</strong> &mdash; confirming your email address is real.</li>
+    </ul>
+    <p>
+      We rely on performance of our agreement with you to run the service, and on your
+      consent for access to your photo library, which you can withdraw at any time in
+      your device settings.
+    </p>
+  </section>
+
+  <section>
+    <div class="head"><span class="num">04</span><h2 class="title">Location, specifically</h2></div>
+    <p>
+      <strong>Stampt does not request or use your device&rsquo;s location.</strong> The app
+      contains no location-tracking capability &mdash; it cannot see where you are, now or in
+      the background.
+    </p>
+    <p>
+      The only location data Stampt ever reads is what your camera already stored inside
+      a photo you chose to attach. If a photo has no coordinates, or you stripped them,
+      Stampt simply has no location for it. To stop this entirely, turn off location for
+      your camera app in your device settings.
+    </p>
+  </section>
+
+  <section>
+    <div class="head"><span class="num">05</span><h2 class="title">Who else sees your data</h2></div>
+    <p>We do not sell your personal information. We share it only with the services that make the app work:</p>
+    <div class="scroller">
+      <table>
+        <thead>
+          <tr><th scope="col">Service</th><th scope="col">What it receives</th><th scope="col">Why</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Google Firebase</td>
+            <td>Account details, trips, notes, photos</td>
+            <td>Sign-in, database, and photo storage</td>
+          </tr>
+          <tr>
+            <td>Geoapify</td>
+            <td>The place text you type in search</td>
+            <td>Returning matching place suggestions</td>
+          </tr>
+          <tr>
+            <td>OpenStreetMap&nbsp;(Nominatim)</td>
+            <td>Coordinates from a photo</td>
+            <td>Turning coordinates into a place name</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>
+      Each provider handles data under its own privacy policy. We may also disclose
+      information where the law requires it.
+    </p>
+  </section>
+
+  <section>
+    <div class="head"><span class="num">06</span><h2 class="title">What other users see</h2></div>
+    <p>
+      When you share a passport or a wishlist, the people in it can see its contents &mdash;
+      places, dates, notes and photos &mdash; along with your name and profile picture. Anyone
+      signed in to Stampt who has your friend code can send you a friend request.
+    </p>
+    <p>
+      Treat anything you add to a shared trip as visible to everyone in that trip.
+      Removing yourself from a trip stops your future contributions appearing, but does
+      not withdraw what you already added.
+    </p>
+  </section>
+
+  <section>
+    <div class="head"><span class="num">07</span><h2 class="title">Storage and security</h2></div>
+    <p>
+      Your data is held on Google Firebase infrastructure in the
+      <strong>us-central1</strong> region (Iowa, United States). If you are outside the
+      United States, this means your information is transferred to and stored there.
+      Traffic is encrypted in transit, and access rules restrict trip content to its
+      members.
+    </p>
+    <p>
+      No service can promise perfect security. If a breach affects your personal data,
+      we will notify you and the relevant authority where the law requires it.
+    </p>
+  </section>
+
+  <section>
+    <div class="head"><span class="num">08</span><h2 class="title">Keeping and deleting your data</h2></div>
+    <p>
+      We keep your information for as long as your account exists. You can delete your
+      account at any time from <strong>Profile &rarr; Delete Account</strong> inside the app.
+    </p>
+    <p>Deleting your account removes your profile, your photos, and any trip where you
+      are the only member. A trip you share with other people is left intact for them,
+      so their journal is not destroyed along with yours &mdash; which means content you
+      contributed to a shared trip stays visible to that trip after you have gone. If
+      you want that content gone, remove it from the trip before deleting your account.</p>
+    <p>
+      Backup copies are purged within <strong>30 days</strong>.
+    </p>
+  </section>
+
+  <section>
+    <div class="head"><span class="num">09</span><h2 class="title">Your rights</h2></div>
+    <p>
+      Depending on where you live, you may have the right to access, correct, export or
+      erase your personal data, to object to or restrict how it is used, and to complain
+      to your data protection authority.
+    </p>
+    <p>
+      You can edit your profile and delete your account directly in the app. For anything
+      else, write to <a href="mailto:stampt.2026@gmail.com">stampt.2026@gmail.com</a>
+      and we will respond within <strong>30 days</strong>.
+    </p>
+  </section>
+
+  <section>
+    <div class="head"><span class="num">10</span><h2 class="title">Children</h2></div>
+    <p>
+      Stampt is not directed at children under <strong>13</strong>, and we do
+      not knowingly collect their personal information. If you believe a child has created
+      an account, contact us and we will remove it.
+    </p>
+  </section>
+
+  <section>
+    <div class="head"><span class="num">11</span><h2 class="title">Changes to this policy</h2></div>
+    <p>
+      If we change how we handle your data, we will update this page and move the
+      &ldquo;last updated&rdquo; date. Significant changes will be notified in the app
+      before they take effect.
+    </p>
+  </section>
+
+  <footer>
+    Stampt &middot; Privacy Policy &middot; 22 December 2026 &middot; stampt.2026@gmail.com
+  </footer>
+
+</div>
+
+</body>
+</html>
